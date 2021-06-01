@@ -1,8 +1,8 @@
-1- Caso não tenha começado a trabalhar numa branch nova ainda
+1 Caso não tenha começado a trabalhar numa branch nova ainda
 - Na master, git pull origin master para atualizar a master do seu computador com a master do github
 - Se necessário, bundle install, yarn install e/ou rails db:migrate para fazermos instalações necessárias
 - Comece sua nova feature/alteração numa nova branch com git checkout -b nome-da-branch. Ela estará atualizada
-2- Caso já esteja trabalhando numa branch e ficou sabendo do merge
+2 Caso já esteja trabalhando numa branch e ficou sabendo do merge
 - Antes de mais nada,  git add . && git commit -m na sua branch. Seu git status deve falar que está clean
 - Vá para a sua branch da master, isto é, git checkout master
 - Na master, git pull origin master para atualizar a master do seu computador com a master do github
